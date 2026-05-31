@@ -1,0 +1,49 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.13.35919.96
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{54435603-DBB4-11D2-8724-00A0C9A8B90C}") = "setup_maya_2023", "setup_maya_2023.vdproj", "{CA997E80-C17C-A430-2FB9-7264985E0668}"
+EndProject
+Project("{54435603-DBB4-11D2-8724-00A0C9A8B90C}") = "setup_maya_2024", "setup_maya_2024.vdproj", "{934AA0D0-F993-5662-1024-F3E9DE97C6D8}"
+EndProject
+Project("{54435603-DBB4-11D2-8724-00A0C9A8B90C}") = "setup_maya_2025", "setup_maya_2025.vdproj", "{C802CEA3-0438-73F5-D5F3-C3D11A6D075C}"
+EndProject
+Project("{54435603-DBB4-11D2-8724-00A0C9A8B90C}") = "setup_maya_2026", "setup_maya_2026.vdproj", "{F5E9BF44-14EE-7165-BD09-259C50E1F753}"
+EndProject
+Project("{54435603-DBB4-11D2-8724-00A0C9A8B90C}") = "setup_maya_2027", "setup_maya_2027.vdproj", "{19654C70-C7D7-601C-5B46-B7FE2614D353}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Default = Debug|Default
+		Release|Default = Release|Default
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{CA997E80-C17C-A430-2FB9-7264985E0668}.Debug|Default.ActiveCfg = Debug
+		{CA997E80-C17C-A430-2FB9-7264985E0668}.Debug|Default.Build.0 = Debug
+		{CA997E80-C17C-A430-2FB9-7264985E0668}.Release|Default.ActiveCfg = Release
+		{CA997E80-C17C-A430-2FB9-7264985E0668}.Release|Default.Build.0 = Release
+		{934AA0D0-F993-5662-1024-F3E9DE97C6D8}.Debug|Default.ActiveCfg = Debug
+		{934AA0D0-F993-5662-1024-F3E9DE97C6D8}.Debug|Default.Build.0 = Debug
+		{934AA0D0-F993-5662-1024-F3E9DE97C6D8}.Release|Default.ActiveCfg = Release
+		{934AA0D0-F993-5662-1024-F3E9DE97C6D8}.Release|Default.Build.0 = Release
+		{C802CEA3-0438-73F5-D5F3-C3D11A6D075C}.Debug|Default.ActiveCfg = Debug
+		{C802CEA3-0438-73F5-D5F3-C3D11A6D075C}.Debug|Default.Build.0 = Debug
+		{C802CEA3-0438-73F5-D5F3-C3D11A6D075C}.Release|Default.ActiveCfg = Release
+		{C802CEA3-0438-73F5-D5F3-C3D11A6D075C}.Release|Default.Build.0 = Release
+		{F5E9BF44-14EE-7165-BD09-259C50E1F753}.Debug|Default.ActiveCfg = Debug
+		{F5E9BF44-14EE-7165-BD09-259C50E1F753}.Debug|Default.Build.0 = Debug
+		{F5E9BF44-14EE-7165-BD09-259C50E1F753}.Release|Default.ActiveCfg = Release
+		{F5E9BF44-14EE-7165-BD09-259C50E1F753}.Release|Default.Build.0 = Release
+		{19654C70-C7D7-601C-5B46-B7FE2614D353}.Debug|Default.ActiveCfg = Debug
+		{19654C70-C7D7-601C-5B46-B7FE2614D353}.Debug|Default.Build.0 = Debug
+		{19654C70-C7D7-601C-5B46-B7FE2614D353}.Release|Default.ActiveCfg = Release
+		{19654C70-C7D7-601C-5B46-B7FE2614D353}.Release|Default.Build.0 = Release
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {B7E4E613-0A75-48CE-BDEC-B09A8B849D6C}
+	EndGlobalSection
+EndGlobal
