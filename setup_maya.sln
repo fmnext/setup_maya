@@ -1,7 +1,7 @@
 ﻿
 Microsoft Visual Studio Solution File, Format Version 12.00
-# Visual Studio Version 17
-VisualStudioVersion = 17.13.35919.96
+# Visual Studio Version 18
+VisualStudioVersion = 18.13.12511.8 oobstable
 MinimumVisualStudioVersion = 10.0.40219.1
 Project("{54435603-DBB4-11D2-8724-00A0C9A8B90C}") = "setup_maya_2023", "setup_maya_2023.vdproj", "{CA997E80-C17C-A430-2FB9-7264985E0668}"
 EndProject
@@ -12,6 +12,8 @@ EndProject
 Project("{54435603-DBB4-11D2-8724-00A0C9A8B90C}") = "setup_maya_2026", "setup_maya_2026.vdproj", "{F5E9BF44-14EE-7165-BD09-259C50E1F753}"
 EndProject
 Project("{54435603-DBB4-11D2-8724-00A0C9A8B90C}") = "setup_maya_2027", "setup_maya_2027.vdproj", "{19654C70-C7D7-601C-5B46-B7FE2614D353}"
+EndProject
+Project("{54435603-DBB4-11D2-8724-00A0C9A8B90C}") = "setup_maya_2028", "setup_maya_2028.vdproj", "{DE7F65AB-88F9-FFFB-A48C-95ECC8853CED}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
@@ -39,6 +41,10 @@ Global
 		{19654C70-C7D7-601C-5B46-B7FE2614D353}.Debug|Default.Build.0 = Debug
 		{19654C70-C7D7-601C-5B46-B7FE2614D353}.Release|Default.ActiveCfg = Release
 		{19654C70-C7D7-601C-5B46-B7FE2614D353}.Release|Default.Build.0 = Release
+		{DE7F65AB-88F9-FFFB-A48C-95ECC8853CED}.Debug|Default.ActiveCfg = Debug
+		{DE7F65AB-88F9-FFFB-A48C-95ECC8853CED}.Debug|Default.Build.0 = Debug
+		{DE7F65AB-88F9-FFFB-A48C-95ECC8853CED}.Release|Default.ActiveCfg = Release
+		{DE7F65AB-88F9-FFFB-A48C-95ECC8853CED}.Release|Default.Build.0 = Release
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
